@@ -1,0 +1,17 @@
+{
+    "$schema": "https://github.com/AvengeMedia/DankMaterialShell/raw/refs/heads/master/PLUGINS/plugin-schema.json",
+    "id": "listviewRepro",
+    "name": "ListView Repro",
+    "description": "Minimal, deterministic demo of the DankListView 0ms ViewTransition bug: Base (shipped) vs Proposed fix, over identical data and model.",
+    "version": "1.0.0",
+    "author": "dcann",
+    "license": "MIT",
+    "icon": "bug_report",
+    "type": "widget",
+    "capabilities": [
+        "dankbar-widget"
+    ],
+    "component": "./ListViewRepro.qml",
+    "requires_dms": ">=1.2.0",
+    "permissions": []
+}
